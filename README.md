@@ -1,5 +1,7 @@
 # heatloop — a real-hardware test of model interoception
 
+**Finding:** Qwen3-4B's distress lives in language, not in its body. Write-up: [Heatloop: Does a Model's Self-Report Track Its Real Hardware State?](https://lucylu.org/writing/heatloop/)
+
 **Does a language model feel what happens to its own hardware?** We tied Qwen3-4B's internal noise to the real load on its GPU, then compared real damage with just *telling* it that it was damaged. The short answer: its distress lives in language, not in its body.
 
 [![The model that can't feel the stove](web/img/talk_cover.png)](https://heatloop-research.netlify.app/talk.pdf)
